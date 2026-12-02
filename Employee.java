@@ -1,7 +1,7 @@
 public class Employee {
 
     private int id;
-    private String name = "John";
+    private String name = "Developer A";
     public Employee(int id, String name) {
         this.id = id;
         this.name = name;
