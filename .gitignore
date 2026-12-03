@@ -1,0 +1,11 @@
+# Ignore Java compiled files
+*.class
+
+# Ignore Maven build folder
+target/
+
+# Ignore log files
+*.log
+
+# Ignore environment configuration
+.env
